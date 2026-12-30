@@ -1,0 +1,12 @@
+Designators,Quantity,Value / Description,Manufacturer,Manufacturer Part Number,Footprint,Notes
+U1,1,CD4017BE,TI,CD4017BE,DIP-16_W7.62mm,5 V CMOS decade counter
+U12,1,TLC555CP,TI,TLC555CP,DIP-8_W7.62mm,CMOS timer; do not fit old NE555P without rechecking logic levels
+U13,1,USB4125-GF-A,GCT,USB4125-GF-A,USB_C_Receptacle_GCT_USB4125-xx-x_6P_TopMnt_Horizontal,Power-only USB-C; verify selected connector matches footprint; 1.0 mm board
+"U2,U3,U4,U5,U6,U7,U8,U9,U10,U11",10,"Red LED, high efficiency / low current",Generic,,LED_0805_2012Metric,Cathode pad 1; anode pad 2; choose red LED rated visible at low current
+R1,1,1k,Generic,,R_0805_2012Metric,"1%, >= 0.1 W"
+R3,1,47k,Generic,,R_0805_2012Metric,"1%, >= 0.1 W"
+"R4,R5",2,5.1k,Generic,,R_0805_2012Metric,"1%, USB-C CC pull-downs"
+"R6,R7,R8,R9,R10,R11,R12,R13,R14,R15",10,3.3k,Generic,,R_0805_2012Metric,"1%, individual LED current limiting"
+"C1,C5",2,10uF,Generic,,C_1206_3216Metric,"X7R ceramic, >= 10 V; actual capacitance may vary with DC bias"
+C2,1,10nF,Generic,,C_0805_2012Metric,"X7R ceramic, >= 10 V"
+"C3,C4",2,100nF,Generic,,C_0805_2012Metric,"X7R ceramic, >= 10 V; one per IC"
